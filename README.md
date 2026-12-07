@@ -16,6 +16,13 @@ This is a final project for a Flutter course.
 |:---:|:---:|:---:|
 | ![Favorites](docs/screenshots/04_favorites.png) | ![Meal planner](docs/screenshots/05_planner.png) | ![Add recipe](docs/screenshots/06_add_recipe.png) |
 
+## Video
+
+
+https://github.com/user-attachments/assets/ff00f22d-8b67-4f9f-8205-de15220c6199
+
+
+
 ## Features
 
 - **Discover recipes:** browse by category or search by name. Results are shown in a responsive grid that loads 10 more recipes as you scroll.
