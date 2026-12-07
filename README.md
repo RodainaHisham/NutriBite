@@ -8,19 +8,18 @@ This is a final project for a Flutter course.
 
 ## Screenshots
 
-| Onboarding | Discover | Recipe details |
-|:---:|:---:|:---:|
-|<img width="390" height="873" alt="image" src="https://github.com/user-attachments/assets/e393d100-6511-4d1b-8cfc-dec563e8d272" />
-|<img width="392" height="874" alt="image" src="https://github.com/user-attachments/assets/6f97731a-0358-4cbe-afcb-d5c5a293dedf" />
-| ![Recipe details](<img width="391" height="879" alt="image" src="https://github.com/user-attachments/assets/71708324-a17d-4a01-9dd8-4dba5341ebb7" />
-|
+### Main Screens
 
-| Favorites | Meal planner | Add recipe |
+| Onboarding | Discover | Recipe Details |
 |:---:|:---:|:---:|
-|<img width="392" height="874" alt="image" src="https://github.com/user-attachments/assets/fcc7d83f-0860-4710-ac6c-e0be85f9f507" />
-|<img width="396" height="880" alt="image" src="https://github.com/user-attachments/assets/11c9e35a-9bf4-4e94-9a13-25e4c3178b0c" />
-|<img width="388" height="879" alt="image" src="https://github.com/user-attachments/assets/4c7a3559-dea6-40ce-9c3e-b37e3095cce8" />
-|
+| <img src="https://github.com/user-attachments/assets/e393d100-6511-4d1b-8cfc-dec563e8d272" width="250" /> | <img src="https://github.com/user-attachments/assets/6f97731a-0358-4cbe-afcb-d5c5a293dedf" width="250" /> | <img src="https://github.com/user-attachments/assets/71708324-a17d-4a01-9dd8-4dba5341ebb7" width="250" /> |
+
+### Additional Screens
+
+| Favorites | Meal Planner | Add Recipe |
+|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/fcc7d83f-0860-4710-ac6c-e0be85f9f507" width="250" /> | <img src="https://github.com/user-attachments/assets/11c9e35a-9bf4-4e94-9a13-25e4c3178b0c" width="250" /> | <img src="https://github.com/user-attachments/assets/4c7a3559-dea6-40ce-9c3e-b37e3095cce8" width="250" /> |
+
 
 ## Video
 
