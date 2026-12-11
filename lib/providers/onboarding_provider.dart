@@ -1,15 +1,28 @@
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+// import 'package:flutter_riverpod/flutter_riverpod.dart';
+//
+// import 'storage_provider.dart';
+//
+// class OnboardingNotifier extends Notifier<bool> {
+//   @override
+//   bool build() => ref.read(storageServiceProvider).isOnboardingDone;
+//
+//   Future<void> complete() async {
+//     await ref.read(storageServiceProvider).setOnboardingDone(value: true);
+//     state = true;
+//   }
+// }
+//
+// final onboardingProvider = NotifierProvider<OnboardingNotifier, bool>(
+//   OnboardingNotifier.new,
+// );
 
-import 'storage_provider.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 class OnboardingNotifier extends Notifier<bool> {
   @override
-  bool build() => ref.read(storageServiceProvider).isOnboardingDone;
+  bool build() => false;
 
-  Future<void> complete() async {
-    await ref.read(storageServiceProvider).setOnboardingDone(value: true);
-    state = true;
-  }
+  void complete() => state = true;
 }
 
 final onboardingProvider = NotifierProvider<OnboardingNotifier, bool>(
