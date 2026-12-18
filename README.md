@@ -39,6 +39,11 @@ https://github.com/user-attachments/assets/ff00f22d-8b67-4f9f-8205-de15220c6199
 - **Onboarding:** shown on the first launch. The app cannot be used until it is completed.
 - **Loading, error, empty and retry states** on every screen that loads data, with clear messages such as "No internet connection" or "The server is having problems".
 
+
+## Notion Link 
+
+-https://app.notion.com/p/NutriBite-Codebase-Overview-43a6b98a8084813ca9c5e32deb028f8e?source=copy_link
+
 ## Data sources
 
 | API | Used for |
